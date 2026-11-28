@@ -4,7 +4,9 @@ print("\nWelcome", name)
 print("1. Check Balance")
 print("2. Deposit")
 print("3. Withdraw")
+p= int(input("pan number:"))
 ch = int(input("Enter your choice: "))
+print("enter your pan number:" ,p)
 if ch == 1:
     print("Your balance is:", balance)
 elif ch == 2:
